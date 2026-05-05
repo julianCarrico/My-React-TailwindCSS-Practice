@@ -1,9 +1,12 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faMagnifyingGlass } from "@fortawesome/free-solid-svg-icons";
+
 const Search = () => {
     return (
         <div className="flex flex-col flex-1 justify-center items-center bg-orange-100">
             <div className="text-orange-400 text-6xl mb-4">Lougle</div>
             <div className="flex mr-4 text-2xl bg-orange-200 w-96 py-4 px-8 rounded-full border border-orange-300">
-                <i className="mr-4 text-2xl text-orange-400 fa-solid fa-magnifying-glass"></i>
+                <FontAwesomeIcon icon={faMagnifyingGlass} className="mr-4 text-2xl text-orange-400" />
                 <input className="bg-orange-200 flex-1 text-lg text-orange-600" />
             </div>
             <div className="flex mt-8">
